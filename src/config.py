@@ -1,0 +1,3 @@
+IMAGE_SIZE = (160, 160)
+EMBEDDING_PATH = "models/embeddings.pkl"
+DISTANCE_THRESHOLD = 0.7
